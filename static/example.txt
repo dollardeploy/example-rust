@@ -1,0 +1,9 @@
+This is a sample static file served by the Rust web server.
+
+You can place any files in the static/ directory and they will be accessible via:
+http://localhost:8080/static/filename
+
+Features:
+- Static file serving
+- Directory listing (when enabled)
+- Proper MIME type detection 
