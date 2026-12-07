@@ -1,0 +1,12 @@
+[package]
+name = "cookie"
+version = "0.18.3"
+edition = "2021"
+publish = false
+description = "Redirects actix-http's cookie 0.16 dependency to the fixed cookie 0.18.3 (RUSTSEC-2026-0594). Accepts cookies without private, signed or secure attributes, which actix-web does not enable."
+
+[lib]
+path = "lib.rs"
+
+[dependencies]
+cookie = "0.18.3"
